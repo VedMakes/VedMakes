@@ -15,13 +15,13 @@ I like the space between a promising experiment and a system people can actually
 
 ---
 
-### 01 / ABOUT
+### ABOUT
 
 I'm an Electronics and Communication Engineering student at IIIT Bhagalpur with an AI/ML minor. I enjoy building end-to-end ML systems, investigating failure modes, and turning ideas into experiments that can be measured.
 
 My interests span **applied ML, retrieval, speech, and reliable AI systems**. I'm looking for opportunities to contribute to ML engineering and applied ML teams, particularly remote internships.
 
-### 02 / SELECTED WORK
+### SELECTED WORK
 
 **[IIIT-BGP IWSLT 2026 Systems for Low-resource ST](https://aclanthology.org/2026.iwslt-1.31/)**  
 IWSLT 2026 · **Equal-contribution co-author**. Research on low-resource Bhojpuri-to-Hindi speech translation, exploring end-to-end and cascaded systems with Wav2Vec2, NLLB-200 and Whisper.  
@@ -43,7 +43,7 @@ An offline Hindi voice assistant bringing speech recognition, language understan
 Network troubleshooting with specialist analyzers, bounded orchestration and an evidence gate. Built to surface what the data supports—and what remains uncertain.  
 `AI agents` `Evidence` `Python` `Systems`
 
-### 03 / TOOLKIT
+### TOOLKIT
 
 | Area | Tools & interests |
 | :--- | :--- |
@@ -52,7 +52,7 @@ Network troubleshooting with specialist analyzers, bounded orchestration and an 
 | **Applied AI** | Retrieval, NLP, speech, agent workflows, error analysis |
 | **Engineering** | Git, Docker, FastAPI, SQLite, MQTT, MCP |
 
-### 04 / CURRENTLY EXPLORING
+### CURRENTLY EXPLORING
 
 - Building ML systems with better evaluation and clearer failure modes.
 - Making model workflows more useful, reproducible and accessible.
