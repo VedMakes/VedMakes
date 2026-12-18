@@ -23,6 +23,10 @@ My interests span **applied ML, retrieval, speech, and reliable AI systems**. I'
 
 ### 02 / SELECTED WORK
 
+**[IIIT-BGP IWSLT 2026 Systems for Low-resource ST](https://aclanthology.org/2026.iwslt-1.31/)**  
+IWSLT 2026 · **Equal-contribution co-author**. Research on low-resource Bhojpuri-to-Hindi speech translation, exploring end-to-end and cascaded systems with Wav2Vec2, NLLB-200 and Whisper.  
+`Speech translation` `Low-resource NLP` `Deep learning`
+
 **[Entity Resolution · Amazon ML Challenge 2026](https://github.com/VedMakes/Amazon-ML-Challange-2026)**  
 A team-built matching pipeline combining a multilingual bi-encoder, cross-encoder and LightGBM. Designed around candidate retrieval, feature engineering and leakage-aware evaluation. The project reports **0.987 outer-holdout** and **0.9829 public leaderboard** F0.5.  
 `Retrieval` `NLP` `LightGBM` `Evaluation`
